@@ -23,7 +23,7 @@ BOT_TOKEN = "8624848662:AAH2ORMJUkNud4EKU89NyXGzJZhnSIm9lIk"
 GITHUB_TOKEN = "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"
 GITHUB_USERNAME = "MAXO-121"
 GITHUB_REPO = "User-data"
-JSON_FILE_PATH = "User.json"          # مسیر فایل داخل ریپو
+JSON_FILE_PATH = "user.json"          # مسیر فایل داخل ریپو
 GITHUB_BRANCH = "main"
 
 ALLOWED_USER_IDS = [7195511082]  # <-- آیدی عددی تلگرام خودتو اینجا بذار
@@ -366,3 +366,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
